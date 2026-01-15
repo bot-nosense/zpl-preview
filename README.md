@@ -1,26 +1,20 @@
-# Project
+# Project ZPL
 
 ## Giải quyết vấn đề
-Mô tả ngắn gọn bài toán thực tế mà dự án này xử lý.
-
-## Phạm vi & mục tiêu
-- Dự án tập trung giải quyết những gì
-- Những gì cố tình không xử lý
+Preview, in tem và xuất tệp PDF cho tệp ZPL.
 
 ## Tổng quan giải pháp
-Mô tả ở mức kiến trúc cao.
-Chi tiết xem: [docs/architecture.md](docs/architecture.md)
+1. Xử lý theo mô hình tách lớp:   
+- Sử dụng: Winform App C# NET 4.8  
+- UI chỉ hiển thị và điều phối  
+- Logic nghiệp vụ tập trung ở lớp Common/Service.  
+2. Preview ZPL qua API, in RAW, và xuất PDF với độ nét cao.  
+3. Các luồng nặng chạy bất đồng bộ, có cơ chế hủy và gom lỗi tập trung (network, rate-limit, payload lớn).  
 
 ## Thành quả (demo / output)
 - Demo: [demo/](demo/)
 - Screenshot: [screenshots/](screenshots/)
 - Sample output: [samples/](samples/)
-
-## Tài liệu kỹ thuật
-- Kiến trúc: [docs/architecture.md](docs/architecture.md)
-- Quyết định thiết kế: [docs/decisions.md](docs/decisions.md)
-- Giới hạn: [docs/limitations.md](docs/limitations.md)
-- Định hướng phát triển: [docs/roadmap.md](docs/roadmap.md)
 
 ## Source code
 Core source code được giữ private.  
@@ -28,21 +22,12 @@ Repo này dùng để showcase tư duy thiết kế và kết quả thực tế.
 
 # Structure
 
-    Project   
-    ├─ build/             
-    │    ├─ VERSION                         
-    │    └─ app-demo.exe                         
-    ├─ demo/                           
-    │    ├─ demo.gif                         
-    │    └─ demo-video.mp4                    
-    ├─ docs/                           
-    │    ├─ architecture.md                           
-    │    ├─ decisions.md                           
-    │    ├─ limitations.md                           
-    │    └─ roadmap.md 
+    Project                         
+    ├─ demo/                                 
+    │    └─ video.mp4  
     ├─ samples/                        
-    │    └─ sample-output.txt  
+    │    └─ sample-iutput.txt  
     ├─ screenshots/                           
     │    ├─ result-output.png                           
-    │    └─ ui-main.png      
+    │    └─ ui.png      
     └─ README.md                     
